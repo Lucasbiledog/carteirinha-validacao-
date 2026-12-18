@@ -16,11 +16,29 @@ strong{color:#111}
 a{color:#5d2cff;text-decoration:underline;font-weight:bold}
 .token{word-break:break-word;font-weight:bold;line-height:1.6;margin-top:10px}
 @media(max-width:600px){h1{font-size:30px}.info{font-size:20px}.card{padding:25px}}
+.foto-aluno {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.foto-aluno img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    object-position: 75% center;
+    border-radius: 12px;
+    border: 3px solid #eee;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
 </style>
 </head>
 <body>
 <div class="card">
 <h1>Autenticidade da Carteirinha de Estudante</h1>
+<div class="foto-aluno">
+    <img src="foto2.webp" alt="Foto do estudante">
+</div>
 <div class="logo"><img src="logo.png" alt="Logo da Instituição"></div>
 <div class="info">Aluno(a): <strong>MARIA EDUARDA SUDRE RIBEIRO</strong></div>
 <div class="info">Matrícula: <a href="#">2025103347</a></div>
